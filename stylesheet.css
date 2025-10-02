@@ -1,0 +1,80 @@
+body
+      {
+         font-family: Arial, sans-serif;
+         margin: 0;
+         padding: 0;
+         background: snow;
+         color: black;
+      }
+
+      header
+      {
+         background: #222;
+         color: ivory;
+         padding: 2rem 1rem;
+         text-align: center;
+      }
+
+      header h1
+      {
+         margin: 0;
+         font-size: 2.5rem;
+      }
+
+      nav
+      {
+         background: slategray;
+         display: flex;
+         justify-content: center;
+         gap: 1rem;
+         padding: 0.5rem;
+      }
+
+      nav a
+      {
+         color: white;
+         text-decoration: none;
+         padding: 0.5rem 1rem;
+      }
+
+      nav a:hover
+      {
+         background: lightslategray;
+      }
+
+      section
+      {
+         padding: 2rem 1rem;
+         max-width: 800px;
+         margin: auto;
+      }
+
+      .project
+      {
+         background: white;
+         padding: 1rem;
+         margin-bottom: 1rem;
+         border-radius: 5px;
+         box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      }
+
+      footer
+      {
+         text-align: center;
+         padding: 1rem;
+         background: #222;
+         color: silver;
+         margin-top: 2rem;
+      }
+
+      .social a
+      {
+         margin: 0 0.5rem;
+         color: silver;
+         text-decoration: none;
+      }
+
+      .social a:hover
+      {
+         color: white;
+      }

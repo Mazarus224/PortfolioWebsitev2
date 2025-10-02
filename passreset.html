@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Reset Page | Malik Robinson</title>
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+
+  <header>
+    <div class="profile-container">
+      <img src="picture.jpg" alt="Profile Picture of Malik Robinson" width="250" height="400" style="border-radius: 50%;">
+    </div>
+    <h1>Malik Robinson</h1>
+    <p><em>Web Developer | Programmer | Researcher</em></p>
+  </header>
+
+  <nav>
+    <ul style="list-style: none; display: flex; gap: 1rem; justify-content: center; padding: 0;">
+      <li><a href="index.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="forms.html">Sign in / Up</a></li>
+    </ul>
+  </nav>
+<body>
+
+<div>
+  <h2>Reset Your Password</h2>
+  <form id="resetForm">
+    <fieldset>
+      <legend>Account Email</legend>
+
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+      <button type="submit">Reset Password</button>
+    </fieldset>
+
+    <hr>
+
+    <div id="errorMsg">Please enter a valid email address.</div>
+    <div id="successMsg">If this email exists, a reset link has been sent.</div>
+  </form>
+</div>
+
+
+  <script>
+    const form = document.getElementById('resetForm');
+    const emailInput = document.getElementById('email');
+    const successMsg = document.getElementById('successMsg');
+    const errorMsg = document.getElementById('errorMsg');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const email = emailInput.value.trim();
+
+      // Basic email validation
+      const emailPattern = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;
+      if (!emailPattern.test(email)) {
+        errorMsg.style.display = 'block';
+        successMsg.style.display = 'none';
+        return;
+      }
+
+      errorMsg.style.display = 'none';
+
+      // Simulate sending email
+      setTimeout(() => {
+        successMsg.style.display = 'block';
+        form.reset();
+      }, 500);
+    });
+  </script>
+
+</body>
+
+<footer style="margin-top: 4rem;">
+    <address>
+      <p>&copy; 2025 Malik Robinson. All rights reserved.</p>
+      <p><a href="termsandcons.html">Terms and Conditions</a></p>
+      <p><a href="privacy.html">Privacy Policy</a></p>
+      <p><a href="cookie.html">Cookie Policy</a></p>
+    </address>
+  </footer>
+
+</body>
+</html>
